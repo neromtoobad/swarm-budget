@@ -174,7 +174,7 @@ There is no Anjoman experience yet. If one is listed before Dec 1, add it here.
 
 ## Before pressing submit
 
-- [ ] Registered on hackathon.telegraphprotocol.com **[you]**
+- [x] Registered on hackathon.telegraphprotocol.com (confirmed by the user Nov 29)
 - [ ] The demo video is recorded and linked here and in the README
 - [ ] The three X updates are posted on separate dates and linked above
 - [x] The tutorial is published and linked (docs/TUTORIAL.md)
