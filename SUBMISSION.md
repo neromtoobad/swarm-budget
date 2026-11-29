@@ -1,6 +1,6 @@
 # Swarm Budget — Telegraph Hackathon Season II submission
 
-Everything the H2 submission form asks for (rules, section 08), in the order the form asks for it. Fill in the lines marked **[you]**. Lines marked **[refresh]** are numbers to update on submission day from `node tools/check-live.mjs https://swarmbudget.nerom.site`. Numbers here are from Nov 20, 2026, 09:00 UTC.
+Everything the H2 submission form asks for (rules, section 08), in the order the form asks for it. Fill in the lines marked **[you]**. Lines marked **[refresh]** are numbers to update on submission day from `node tools/check-live.mjs https://swarmbudget.nerom.site`. Numbers here are from Nov 29, 2026, 17:35 UTC.
 
 ---
 
@@ -52,23 +52,23 @@ They meet the problem on every job, not once a month. A spray drone needs wind, 
 ### What does it improve?
 Today a machine either calls one fixed data provider and trusts whatever comes back, or a person checks an app and decides. Three things change here, each measured on the live app:
 
-- **Quality.** Of 13 answers bought live, 4 (31%) failed the guard **[refresh]**: a storm report for Kerman, Iran instead of Kerman, California, an Estonian grid price with no node or currency for a California node, and satellite reads that were for Illinois or had no reading at all. Each was replaced by a re-buy from another miner, on average 5.1 s later **[refresh]**. No machine acted on any of them. A single-provider integration would have passed every one of them to the machine.
-- **Cost control.** Answers cost about $0.01 each on the testnet node. Data costs $0.060 per hour of machine work and $0.033 per completed job **[refresh]**. Each machine has a hard daily share, so one machine, or one visitor clicking it, cannot use up the others' budget. The owner's switch stops the next purchase, even mid-task. An API key with a monthly plan gives none of these per-machine limits.
+- **Quality.** Of 102 answers the fleet received live, 25 (25%) failed the guard: a storm report for Kerman, Iran instead of Kerman, California, an Estonian grid price with no node or currency for a California node, satellite reads that were for Illinois or had no reading at all, a forecast for Dubai, and a drive time of 14 minutes for 26 km. Each refusal led to a re-buy from another miner (29 re-buys); when one passed, it arrived on average 7.4 s after the refusal. No machine acted on any refused answer. A single-provider integration would have passed every one of them to the machine.
+- **Cost control.** Answers cost about $0.01 each on the testnet node. Data costs $0.035 per hour of machine work and $0.031 per completed job. Each machine has a hard daily share, so one machine, or one visitor clicking it, cannot use up the others' budget. The owner's switch stops the next purchase, even mid-task. An API key with a monthly plan gives none of these per-machine limits.
 - **Accountability.** Every action links to the paid answers it used, through their public signal records and escrow receipts. The fleet also scores its own forecasts: whether the rain call was right, the Brier score, and the miss on the day's high and low, by site and horizon.
 
-It is slower: the median paid answer takes 5.2 s (1.6 s to 28.8 s) **[refresh]**, against well under a second for a direct API call. That suits decisions taken minutes before a job, not control loops.
+It is slower: the median paid answer takes 7.1 s (3.4 s to 55.5 s), against well under a second for a direct API call. That suits decisions taken minutes before a job, not control loops.
 
 ### What does it do today?
 All of this is live at https://swarmbudget.nerom.site on the Telegraph testnet node (devnode.telegraphprotocol.com), paid from escrow on Ethereum Sepolia:
-- 13 paid answers, $0.13 spent, 4 refused, 4 re-buys, 4 completed jobs from 8 decisions **[refresh]**. Each answer has a public signal record that names our wallet as the buyer, for example [0x6a60…e877](https://devnode.telegraphprotocol.com/engine/v1/signal/0x6a6085b78198574f443ce279ea86be2e4c725a02a4a8fdabd11b1a9e3360e877). The escrow account is on the node's [ledger](https://devnode.telegraphprotocol.com/v1/ledger/account/0x8482e592d6b28d3f5b713cc4576d6ce216b2a78e).
-- Autonomous purchases: the server runs one machine every 6 hours on its own, with no visitor involved (`server/src/server.mjs:52-69`, `server/src/autopilot.mjs`). The schedule is read from the saved decisions, so a redeploy neither resets the clock nor sends the turn back to the first machine. First automatic run: Kite on Nov 20 at 10:36 UTC bought a storm alert ([0x348d…5c4b](https://devnode.telegraphprotocol.com/engine/v1/signal/0x348d443fd364d3ba9038f956b3bb5b30d9dee4354ae598dd16a9479b39e65c4b), with our wallet as the buyer on the node) and a rain forecast, both accepted, and sprayed: "gusts 14.4 km/h, 5% rain chance". The page marks such decisions "on its own schedule", and `/api/state` shows their trigger as `auto`. **[refresh]** the count of automatic decisions.
+- 101 paid answers, $1.01 spent, 25 refused, 29 re-buys, 33 completed jobs from 50 decisions. Each answer has a public signal record that names our wallet as the buyer, for example [0x6a60…e877](https://devnode.telegraphprotocol.com/engine/v1/signal/0x6a6085b78198574f443ce279ea86be2e4c725a02a4a8fdabd11b1a9e3360e877). The escrow account is on the node's [ledger](https://devnode.telegraphprotocol.com/v1/ledger/account/0x8482e592d6b28d3f5b713cc4576d6ce216b2a78e).
+- Autonomous purchases: the server runs one machine every 6 hours on its own, with no visitor involved (`server/src/server.mjs:52-69`, `server/src/autopilot.mjs`). The schedule is read from the saved decisions, so a redeploy neither resets the clock nor sends the turn back to the first machine. First automatic run: Kite on Nov 20 at 10:36 UTC bought a storm alert ([0x348d…5c4b](https://devnode.telegraphprotocol.com/engine/v1/signal/0x348d443fd364d3ba9038f956b3bb5b30d9dee4354ae598dd16a9479b39e65c4b), with our wallet as the buyer on the node) and a rain forecast, both accepted, and sprayed: "gusts 14.4 km/h, 5% rain chance". The page marks such decisions "on its own schedule", and `/api/state` shows their trigger as `auto`. 38 of the 50 decisions so far were automatic.
 - Mission tests from the page:
   - Bad miner: refused, then bought again.
   - Revoke pay: nothing is bought after the withdrawal, and the drone stays on the pad.
   - Unplug sensor: Haul holds and spends $0.00.
   - Uncertain perception happens in normal runs: Lark refuses a satellite read with no reading, and a cloud-covered read counts as inconclusive.
-- The forecast check: 1 forecast scored so far (a 6-hour forecast said 14% rain and Kerman recorded 14.2 mm, a wrong call with Brier 0.74). One 24-hour forecast is waiting for its day to end **[refresh]**.
-- Latency: median 5.2 s per paid answer **[refresh]**.
+- The forecast check: 16 forecasts scored so far, rain called right 15 of 16, Brier 0.055 (0 is perfect, 0.25 is a coin flip). 24-hour forecasts: 7 of 7, Brier 0.008, the day's high off by 1.4 °C and the low by 1.1 °C on average. 6-hour forecasts, scored against the whole day's rain: 8 of 9, Brier 0.093. The one wrong call was the first scored: a 6-hour forecast said 14% rain and Kerman recorded 14.2 mm (Brier 0.74). Two more are waiting for their day to end.
+- Latency: median 7.1 s per paid answer.
 - 53 tests (`npm test`). `tools/check-live.mjs` passes 13/13 against the live app and node.
 
 ### Why would someone adopt it?
@@ -178,7 +178,7 @@ There is no Anjoman experience yet. If one is listed before Dec 1, add it here.
 - [x] The demo video is recorded and linked here (YouTube, Nov 29)
 - [ ] The three X updates are posted on separate dates and linked above
 - [x] The tutorial is published and linked (docs/TUTORIAL.md)
-- [ ] Every **[refresh]** line is updated, and `check-live` passes
+- [x] Every **[refresh]** line is updated, and `check-live` passes (Nov 29, 17:35 UTC)
 - [x] At least one automatic (`auto`) decision on the live app, with its signal link in section 4 (Kite, Nov 20 10:36 UTC)
 - [ ] `/submit` is posted on #199 and #194
 - [ ] The live app and its Railway service stay up through judging
