@@ -27,11 +27,16 @@ await check("app is up and has made decisions", async () => {
 });
 
 await check("every purchase carries a Telegraph signal hash and an escrow receipt", async () => {
-  const paid = purchases.filter((p) => p.status === 200);
+  // A 200 with cost 0 is a free answer the node served from a fallback (miner "openai"): nothing was charged, so
+  // there is no escrow receipt to check. It is counted and named here, never as a paid purchase.
+  const answered = purchases.filter((p) => p.status === 200);
+  const free = answered.filter((p) => !(p.cost_usd > 0) && !p.receipt_hash);
+  const paid = answered.filter((p) => !free.includes(p));
   must(paid.length > 0, "no paid purchases");
   const missing = paid.filter((p) => !p.signal_hash || !p.receipt_hash);
   must(missing.length === 0, `${missing.length} paid purchases without signal or receipt`);
-  return `${paid.length} paid purchases on rail ${[...new Set(paid.map((p) => p.rail))].join(", ")}`;
+  const note = free.length ? `; ${free.length} free fallback answer(s) with no charge (purchase ${free.map((p) => p.id).join(", ")})` : "";
+  return `${paid.length} paid purchases on rail ${[...new Set(paid.map((p) => p.rail))].join(", ")}${note}`;
 });
 
 await check("the node's public signal record names our wallet as the buyer", async () => {
