@@ -193,4 +193,4 @@ To register your own copy: change `id`, `slug` and `base_url` in [pinpoint-weath
 - **A bare name is a guess.** `Kerman` goes to the largest Kerman. The answer says so and lists the others, but a buyer who means the small one must add the region.
 - **In-memory counters.** `/health` resets when the process restarts.
 - **Ranking.** The miner was registered on 25 November 2026 and is in its 7-day grace period. It has no finalized rank yet, and none is claimed.
-- **Demand.** The only purchases so far are our own integration tests.
+- **Demand.** The only purchases so far are our own: integration tests, plus one storm alert the node routed to it for the Swarm Budget fleet on Nov 26 (same wallet).

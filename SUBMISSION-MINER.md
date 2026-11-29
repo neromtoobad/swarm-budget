@@ -6,7 +6,7 @@ What the submission form asks for (rules, section 08), in order. Lines marked **
 
 | Field | Answer |
 |---|---|
-| Team / contact | **[you]** same as the Swarm Budget entry |
+| Team / contact | Same as the Swarm Budget entry: solo, neromtoobad (GitHub) / Nerom Studio (@NeromStudio on X) |
 | Track | Miners / Providers |
 | Project name | Pinpoint Weather |
 | Miner–Intent pairs | Miner `3672120` (`pinpoint-weather`, registration `6195`) on `STORM_ALERT_GENERAL`, `WEATHER_FORECAST_GENERAL`, `WEATHER_FORECAST_VERIFY_GENERAL`, `WEATHER_CHECK_TEMPERATURE` |
@@ -26,9 +26,9 @@ What the submission form asks for (rules, section 08), in order. Lines marked **
 >
 > It exists because our own app, Swarm Budget, paid for a storm alert for Kerman, California and got one for Kerman, Iran. We then asked eight live storm miners about 48 real towns that share a name with a bigger place. The two ranked first and second answered for the wrong town 42 and 43 times. Pinpoint and one other miner got all 48 right, refused all 8 made-up places and handled all 5 coordinate requests.
 >
-> It runs on Telegraph testnet. Its only purchases so far are our own integration tests, and it has no finalized rank yet. The benchmark, its frozen cases and every raw reply are in the repository, so anyone can rerun it or add cases.
+> It runs on Telegraph testnet. Its only purchases so far are our own: integration tests, plus one storm alert the node routed to it for the Swarm Budget fleet on Nov 26. It has no finalized rank yet. The benchmark, its frozen cases and every raw reply are in the repository, so anyone can rerun it or add cases.
 
-Growth links are the same as the Swarm Budget entry, plus: **[you]** the X post that introduces the miner (planned in X-POSTS.md).
+Growth links are the same as the Swarm Budget entry, plus the X post that introduces the miner: https://x.com/NeromStudio/status/2125862467041398834 (Nov 26).
 
 ## 4. How to run it
 
@@ -80,7 +80,7 @@ Costs: the floor price, $0.01 a request. Known limits are listed in [miner/READM
 
 ## 6. Showcase permission
 
-**[you]** Your choice. Suggested: the page, the benchmark table and the README may be shared publicly.
+The page, the benchmark table and the README may be shared publicly by Telegraph, crediting neromtoobad and linking the repo.
 
 ## 7. Prior work and reuse
 

@@ -8,7 +8,7 @@ Everything the H2 submission form asks for (rules, section 08), in the order the
 
 | Field | Answer |
 |---|---|
-| Team / contact | **[you]** solo entry, your name and contact email as on your H2 registration |
+| Team / contact | Solo entry by neromtoobad (GitHub) / Nerom Studio (@NeromStudio on X). Contact: the email on the H2 registration, kept out of this public repo |
 | Track | Apps & Agents. Two more entries by the same team: [Miners / Providers](SUBMISSION-MINER.md) and [Evaluators](SUBMISSION-EVALUATOR.md) |
 | Project name | Swarm Budget |
 | Missions | 11 Autonomous Systems (route 1 "Budget per machine", [bounty #199](https://github.com/telegraphprotocol/bounties/issues/199)); 06 Resources & Agriculture ([bounty #194](https://github.com/telegraphprotocol/bounties/issues/194)) |
@@ -34,12 +34,13 @@ Everything the H2 submission form asks for (rules, section 08), in the order the
 **Links to original H2 updates** (add each one as it is posted):
 - X update 1: https://x.com/NeromStudio/status/2125357221441589297 (Nov 24)
 - X update 2: https://x.com/NeromStudio/status/2125499811767910815 (Nov 25)
-- X update 3: **[you]** link
+- X update 3: https://x.com/NeromStudio/status/2125862467041398834 (Nov 26, the Pinpoint Weather miner)
+- More X updates: https://x.com/NeromStudio/status/2125982950743281712 (Nov 26, test pairs and the scorer), https://x.com/NeromStudio/status/2126586948521259014 (Nov 28, a paid answer that passed and was still wrong), https://x.com/NeromStudio/status/2127078567313879090 (Nov 29, checked-ask for other builders)
 - Tutorial: [Pay for an answer on Telegraph from Node, check it, and buy again when it's wrong](https://github.com/neromtoobad/swarm-budget/blob/main/docs/TUTORIAL.md), with a one-file example, [examples/pay-and-check.mjs](https://github.com/neromtoobad/swarm-budget/blob/main/examples/pay-and-check.mjs). Also on DEV: **[you]** add the public dev.to link once the draft (staged Nov 20) is published
 - Bounty progress: [#199 /progress](https://github.com/telegraphprotocol/bounties/issues/199), [#194 /progress](https://github.com/telegraphprotocol/bounties/issues/194)
 - Evidence for another builder's network report: [#211](https://github.com/telegraphprotocol/bounties/issues/211). A storm miner resolved "Kerman, California" to Iran.
 - Reusable package for other builders: [checked-ask](https://github.com/neromtoobad/swarm-budget/tree/main/packages/checked-ask), the same buy, check and re-buy as a library or an MCP server for AI agents (`npx -y github:neromtoobad/swarm-budget`), with spending limits enforced in code. The fleet runs on it.
-- Independent developer testing: none to report yet. **[you]** add any outside tester or issue here.
+- Independent developer testing: none to report.
 
 ## 4. Commercial questions (Apps & Agents)
 
@@ -157,7 +158,7 @@ The first purchase goes to a miner seen answering for Estonia. The guard refuses
 
 ## 7. Showcase permission
 
-**[you]** This is your choice, and it doesn't affect technical scores. Suggested answer:
+Answer:
 
 > All text, screenshots, recordings and tutorials for Swarm Budget may be shared publicly by Telegraph, crediting neromtoobad and linking the repo. The live app may be featured. Yes to possible buyer introductions.
 

@@ -6,7 +6,7 @@ What the submission form asks for (rules, section 08), in order. Lines marked **
 
 | Field | Answer |
 |---|---|
-| Team / contact | **[you]** same as the Swarm Budget entry |
+| Team / contact | Same as the Swarm Budget entry: solo, neromtoobad (GitHub) / Nerom Studio (@NeromStudio on X) |
 | Track | Evaluators (evaluation material; one adapter registered and rejected) |
 | Project name | Place-trap evaluation packs |
 | Intents and material version | `STORM_ALERT_GENERAL` (220 rows), `WEATHER_FORECAST_GENERAL` (220), `WEATHER_FORECAST_VERIFY_GENERAL` (130). Version 1, uploaded 25 November 2026; each file's sha256 is in [evaluator/results/](evaluator/results/) |
@@ -81,7 +81,7 @@ Costs: none. Uploading material has no fee or bond.
 
 ## 6. Showcase permission
 
-**[you]** Your choice. Suggested: the README, the tables and the packs may be shared publicly.
+The README, the tables and the packs may be shared publicly by Telegraph, crediting neromtoobad and linking the repo.
 
 ## 7. Prior work and reuse
 
