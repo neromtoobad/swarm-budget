@@ -18,7 +18,7 @@ What the submission form asks for (rules, section 08), in order. Lines marked **
 
 ## 2. Short demo
 
-**[you]** 2–5 minute video link. What it shows: the Kerman, Iran answer and why a format check passes it; one row of each kind; `node check/compare.mjs` printing the three-judge table; the upload reply and the pool read-back on the node.
+https://youtu.be/onsjfJ7KLv4 (4:24; the same video covers all three entries: app, miner, evaluation pairs)
 
 ## 3. Short public summary
 

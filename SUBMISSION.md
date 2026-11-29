@@ -19,7 +19,7 @@ Everything the H2 submission form asks for (rules, section 08), in the order the
 
 ## 2. Short demo
 
-**[you]** 2–5 minute video link, recorded after the UI is approved. What it shows: the real input (Kite's spray question for Kerman, California), the paid Telegraph answer arriving, the guard refusing a bad one and buying again, the signal record on the public node, and the cost report.
+https://youtu.be/onsjfJ7KLv4 (4:24; the same video covers all three entries: app, miner, evaluation pairs)
 
 ## 3. Short public summary
 
@@ -175,7 +175,7 @@ There is no Anjoman experience yet. If one is listed before Dec 1, add it here.
 ## Before pressing submit
 
 - [x] Registered on hackathon.telegraphprotocol.com (confirmed by the user Nov 29)
-- [ ] The demo video is recorded and linked here and in the README
+- [x] The demo video is recorded and linked here (YouTube, Nov 29)
 - [ ] The three X updates are posted on separate dates and linked above
 - [x] The tutorial is published and linked (docs/TUTORIAL.md)
 - [ ] Every **[refresh]** line is updated, and `check-live` passes

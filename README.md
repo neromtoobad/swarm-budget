@@ -1,6 +1,6 @@
 # Swarm Budget: farm machines that pay for an answer before they move, and refuse the wrong ones
 
-**Live:** [swarmbudget.nerom.site](https://swarmbudget.nerom.site) · **Tutorial:** [pay, check and re-buy on Telegraph from Node](docs/TUTORIAL.md) · **Use the guard in your app or agent:** [`checked-ask`](packages/checked-ask/README.md) (library + MCP server) · **Video:** not recorded yet · **Built at:** Telegraph Hackathon Season II, Nov 2026 (Track 03 Apps & Agents; missions 11 Autonomous Systems and 06 Resources & Agriculture)
+**Live:** [swarmbudget.nerom.site](https://swarmbudget.nerom.site) · **Tutorial:** [pay, check and re-buy on Telegraph from Node](docs/TUTORIAL.md) · **Use the guard in your app or agent:** [`checked-ask`](packages/checked-ask/README.md) (library + MCP server) · **Video:** [4:24 demo on YouTube](https://youtu.be/onsjfJ7KLv4) (app, miner and evaluation pairs) · **Built at:** Telegraph Hackathon Season II, Nov 2026 (Track 03 Apps & Agents; missions 11 Autonomous Systems and 06 Resources & Agriculture)
 
 **Proof:** every answer the fleet uses is a paid Telegraph purchase. Its signal record on the public node names our wallet as the buyer, for example
 [`/engine/v1/signal/0x2be2…99a8`](https://devnode.telegraphprotocol.com/engine/v1/signal/0x2be2cfc707ea4c40e67676a0b3366e0cf9f30dd8287f04a3d3a98df3597199a8),
@@ -104,7 +104,6 @@ The rubric from the Telegraph H2 rules, one row per criterion with where we meet
 - `checked-ask` on npm. It installs from GitHub today (`npx -y github:neromtoobad/swarm-budget` starts the MCP server).
 - Real hardware. The machines are simulated: positions and motion in the 3D view are animation only. Motion follows real outcomes (Kite sprays only after an accepted "act", Haul leaves only when the drive fits), but nothing physical moves.
 - x402 "exact" rail in production. The client supports it (`server/src/telegraph.mjs`, `ask()`), but the public facilitator timed out on settle during the event, so the app pays through escrow.
-- Demo video.
 - Real operating hours. Hours per job are a fixed table per machine (Haul's use the real drive time), since nothing physical runs.
 - Real sensors. "Unplug sensor" simulates the sensor going offline; the rule it exercises (no sensor, no purchase, no move) is real code.
 

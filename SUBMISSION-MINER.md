@@ -18,7 +18,7 @@ What the submission form asks for (rules, section 08), in order. Lines marked **
 
 ## 2. Short demo
 
-**[you]** 2–5 minute video link. What it shows: the Kerman, Iran answer the fleet was sold; the same question to Pinpoint; `Paris, Texas`, `Paris, Kansas` and `Springfield` on the live page; the benchmark table; one paid purchase through the node with its signal record.
+https://youtu.be/onsjfJ7KLv4 (4:24; the same video covers all three entries: app, miner, evaluation pairs)
 
 ## 3. Short public summary
 
