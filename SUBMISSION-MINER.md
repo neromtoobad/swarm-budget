@@ -26,7 +26,7 @@ https://youtu.be/onsjfJ7KLv4 (4:24; the same video covers all three entries: app
 >
 > It exists because our own app, Swarm Budget, paid for a storm alert for Kerman, California and got one for Kerman, Iran. We then asked eight live storm miners about 48 real towns that share a name with a bigger place. The two ranked first and second answered for the wrong town 42 and 43 times. Pinpoint and one other miner got all 48 right, refused all 8 made-up places and handled all 5 coordinate requests.
 >
-> It runs on Telegraph testnet. Its only purchases so far are our own: integration tests, plus one storm alert the node routed to it for the Swarm Budget fleet on Nov 26. It has no finalized rank yet. The benchmark, its frozen cases and every raw reply are in the repository, so anyone can rerun it or add cases.
+> It runs on Telegraph testnet. Its only purchases so far are our own: integration tests, plus three storm alerts the node routed to it for the Swarm Budget fleet on Nov 26, all accepted by the fleet's guard. It has no finalized rank yet. The benchmark, its frozen cases and every raw reply are in the repository, so anyone can rerun it or add cases.
 
 Growth links are the same as the Swarm Budget entry, plus the X post that introduces the miner: https://x.com/NeromStudio/status/2125862467041398834 (Nov 26).
 

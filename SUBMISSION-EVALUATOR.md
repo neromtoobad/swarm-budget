@@ -28,7 +28,7 @@ https://youtu.be/onsjfJ7KLv4 (4:24; the same video covers all three entries: app
 >
 > A check that only asks "are the fields there and in range?" wins 64% of the pairs, and exactly half of the wrong-place, wrong-time and contradiction pairs, which are seven rows in ten. Explicit published rules decide all of them.
 >
-> `WEATHER_FORECAST_GENERAL` had material from four contributors; an Evaluator adapter can only compete once there are five. This upload is the fifth (there are six as of Nov 29).
+> `WEATHER_FORECAST_GENERAL` had material from four contributors; an Evaluator adapter can only compete once there are five. This upload is the fifth (there are six as of Nov 30).
 >
 > We also trained a scorer for forecasts on this kind of material (96.8% on our own held-out towns) and registered it. The node rejected it: on a hidden sample of 30 pairs from other contributors' material it won 43.3%, against a 70% floor. We claim no canonical status or ranking change.
 
